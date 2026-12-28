@@ -1,7 +1,7 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-// Playback 0.2.0, compiled. See LICENSE.
+// Playback 0.2.1, compiled. See LICENSE.
 let package = Package(
     name: "PlaybackKit",
     platforms: [.iOS(.v17)],
@@ -11,8 +11,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PlaybackKit",
-            url: "https://api.playback.dev/sdk/ios/0.2.0/PlaybackKit.xcframework.zip",
-            checksum: "2965c6e87b1ac35cff0c50434545d32c9ec3d726ef752ba66637a21bb7646cba"
+            url: "https://api.playback.dev/sdk/ios/0.2.1/PlaybackKit.xcframework.zip",
+            checksum: "3ea9139431e68edfeab521a66bcae9e44b15114988fdae3f5c40fc9eb181827b"
         ),
     ]
 )
