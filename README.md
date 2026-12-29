@@ -6,7 +6,7 @@ In-app feedback for iOS testers. They shake the phone, tap what's wrong and writ
 
 ## Install
 
-Needs iOS 17 or later.
+Needs iOS 15 or later.
 
 1. Make an account at [app.playback.dev](https://app.playback.dev) and add your app.
 2. In Xcode, choose **File › Add Package Dependencies**, enter `https://github.com/playbackdotdev/PlaybackKit`, and link **PlaybackKit** to your app.
